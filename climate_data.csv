@@ -1,0 +1,11 @@
+electricity_kwh,transport_type,diet_type,carbon_footprint
+100,public,vegetarian,80
+250,car,nonveg,220
+180,bike,vegetarian,120
+400,car,nonveg,350
+90,public,vegan,60
+300,car,vegetarian,250
+150,bike,nonveg,130
+500,car,nonveg,420
+120,public,vegetarian,100
+350,car,nonveg,300

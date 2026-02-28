@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Climate Action AI</title>
+</head>
+<body>
+    <h1>🌍 Climate Action Recommender</h1>
+
+    <form method="POST">
+        <label>Monthly Electricity Usage (kWh):</label><br>
+        <input type="number" name="electricity" required><br><br>
+
+        <label>Transport Type:</label><br>
+        <select name="transport">
+            <option value="car">Car</option>
+            <option value="public">Public Transport</option>
+            <option value="bike">Bike</option>
+        </select><br><br>
+
+        <label>Diet Type:</label><br>
+        <select name="diet">
+            <option value="nonveg">Non-Vegetarian</option>
+            <option value="vegetarian">Vegetarian</option>
+            <option value="vegan">Vegan</option>
+        </select><br><br>
+
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if result %}
+        <h2>Estimated Monthly Carbon Footprint: {{ result }} kg CO2</h2>
+
+        <h3>Recommendations:</h3>
+        <ul>
+            {% for suggestion in suggestions %}
+                <li>{{ suggestion }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>
